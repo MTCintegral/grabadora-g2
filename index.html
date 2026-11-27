@@ -7,6 +7,12 @@
     <style>
       body { font-family: system-ui, sans-serif; max-width: 720px; margin: 32px auto; padding: 0 16px; line-height: 1.55; color: #222; background: #fff; }
       h1 { font-size: 1.8rem; } h2 { font-size: 1.15rem; margin-top: 28px; }
+      figure { margin: 0; }
+      figcaption { font-size: 0.85rem; color: #666; margin-top: 6px; text-align: center; }
+      .gafas { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+      .gafas img { width: 100%; display: block; background: #0d0f0d; border-radius: 14px; padding: 4px; box-sizing: border-box; }
+      .movil { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
+      .movil img { width: 100%; display: block; border-radius: 18px; border: 1px solid #ddd; }
       .es { color: #555; border-top: 1px solid #ddd; margin-top: 36px; padding-top: 12px; }
       @media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } a { color: #8ab4f8; } .es { color: #aaa; border-color: #333; } }
     </style>
@@ -24,6 +30,20 @@
       <li>Available in English, Spanish, Catalan, French, German, Italian, Portuguese, Dutch, Chinese, Japanese and Korean.</li>
       <li>Always tell the people you record; in some countries their consent is required.</li>
     </ul>
+    <h2 id="screenshots">On your glasses</h2>
+    <div class="gafas">
+      <figure><img src="img/gafas-grabando.png" alt="Glasses display while recording: REC 00:23:49, Tap for the menu" /><figcaption>Recording</figcaption></figure>
+      <figure><img src="img/gafas-menu.png" alt="Glasses menu: Keep recording, Save, Hide display, Discard" /><figcaption>Menu (tap, swipe, tap)</figcaption></figure>
+      <figure><img src="img/gafas-guardada.png" alt="Glasses display after saving: Saved (00:23:55)" /><figcaption>Saved</figcaption></figure>
+    </div>
+
+    <h2>On your phone</h2>
+    <div class="movil">
+      <figure><img src="img/movil-lista.png" alt="Phone app: list of recordings, all uploaded to Google Drive" /><figcaption>Your recordings, uploaded to Drive</figcaption></figure>
+      <figure><img src="img/movil-grabando.png" alt="Phone app while recording: Recording 00:23:53 and a Save button" /><figcaption>Recording, with the phone too</figcaption></figure>
+      <figure><img src="img/movil-bienvenida.png" alt="Welcome screen with language selector and privacy notice" /><figcaption>Choose your language</figcaption></figure>
+    </div>
+
     <p><a href="privacidad.html">Privacy policy</a></p>
     <p>Developed by MTC Integral. Contact: <a href="mailto:info@mtcintegral.com">info@mtcintegral.com</a>.</p>
 
