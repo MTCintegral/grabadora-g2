@@ -7,64 +7,111 @@
     <style>
       body { font-family: system-ui, sans-serif; max-width: 720px; margin: 32px auto; padding: 0 16px; line-height: 1.55; color: #222; background: #fff; }
       h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 28px; }
+      table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+      th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
+      th { background: #f5f5f5; }
       .en { color: #555; border-top: 1px solid #ddd; margin-top: 40px; padding-top: 16px; }
-      @media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } .en { color: #aaa; border-color: #333; } a { color: #8ab4f8; } }
+      @media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } th { background: #222; } th, td { border-color: #333; } .en { color: #aaa; border-color: #333; } a { color: #8ab4f8; } }
     </style>
   </head>
   <body>
     <h1>Grabadora G2 · Política de privacidad</h1>
-    <p>Última actualización: 16 de noviembre de 2026.</p>
+    <p>Última actualización: 27 de noviembre de 2026.</p>
 
-    <p>Grabadora G2 es un complemento para las gafas Even Realities G2 que graba reuniones con los micrófonos
-    de las gafas y guarda las grabaciones en el Google Drive del propio usuario. Lo desarrolla MTC Integral.</p>
+    <p>Grabadora G2 es un complemento (plugin) para las gafas Even Realities G2, distribuido a través de Even Hub, que graba
+    reuniones con los micrófonos de las gafas y guarda las grabaciones en el móvil del usuario y, si este lo elige, en su
+    propio Google Drive.</p>
 
-    <h2>Qué datos trata la app</h2>
+    <h2>1. Responsable del tratamiento</h2>
+    <p>MTC Integral es el responsable de la app. Para cualquier consulta sobre privacidad o para ejercer tus derechos:
+    <a href="https://github.com/MTCintegral/grabadora-g2/issues">abre una consulta en GitHub</a>.</p>
+    <p>Even Realities, que proporciona la app de Even y la plataforma Even Hub, es un responsable independiente de los datos
+    que trata en su propia app; consulta su política de privacidad.</p>
+
+    <h2>2. Qué datos se tratan, para qué y con qué base legal</h2>
+    <table>
+      <tr><th>Datos</th><th>Finalidad</th><th>Base legal (RGPD)</th></tr>
+      <tr>
+        <td><b>Audio</b> captado por los micrófonos de las gafas mientras grabas. Puede incluir la voz de otras personas.</td>
+        <td>Crear la grabación que tú pides y guardarla.</td>
+        <td>Tu consentimiento (art. 6.1.a), que das en la pantalla «Antes de empezar». Solo se graba cuando tú lo inicias.</td>
+      </tr>
+      <tr>
+        <td><b>Datos de cada grabación</b>: fecha, hora, duración e incidencias técnicas (por ejemplo, huecos de audio).</td>
+        <td>Mostrarte la lista de grabaciones y avisarte si algo falló.</td>
+        <td>Ejecución del servicio que pides (art. 6.1.b).</td>
+      </tr>
+      <tr>
+        <td><b>Credencial de Google</b> (token de acceso), solo si conectas Google Drive.</td>
+        <td>Subir las grabaciones a tu Drive sin volver a iniciar sesión.</td>
+        <td>Tu consentimiento al conectar Drive (art. 6.1.a).</td>
+      </tr>
+    </table>
+    <p>La app no pide nombre, correo, ubicación ni ningún otro dato, no usa cookies de seguimiento ni analítica, y no crea perfiles.</p>
+
+    <h2>3. Dónde se guardan y con quién se comparten</h2>
     <ul>
-      <li><b>Audio de las grabaciones.</b> Solo se graba cuando el usuario lo inicia. El audio se guarda en el
-      almacenamiento local de la app de Even en el móvil del usuario y se sube a su Google Drive.</li>
-      <li><b>Acceso a Google Drive.</b> La app pide únicamente el permiso <code>drive.file</code>: solo puede ver y
-      modificar los archivos y carpetas que ella misma crea (la carpeta «Reuniones G2» y las grabaciones).
-      No puede ver ningún otro archivo del Drive del usuario.</li>
-      <li><b>Credencial de Google.</b> El token de acceso se guarda solo en el móvil del usuario, dentro del
-      almacenamiento de la app de Even, para poder subir las grabaciones sin volver a iniciar sesión.</li>
+      <li><b>En tu móvil</b>, dentro del almacenamiento de la app de Even.</li>
+      <li><b>En tu Google Drive</b>, solo si lo conectas: carpeta «Reuniones G2», ordenada por mes y día. La app pide únicamente el
+      permiso <code>drive.file</code>, así que solo puede ver y modificar los archivos y carpetas que ella misma crea. Google LLC
+      presta este servicio como parte de tu propia cuenta de Google; puede implicar transferencias fuera del Espacio Económico
+      Europeo, amparadas por el Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo de Google.</li>
+      <li><b>Nada más.</b> MTC Integral no tiene servidores que reciban tus grabaciones: no las ve, no las vende, no las usa para
+      publicidad ni para entrenar modelos de inteligencia artificial.</li>
     </ul>
 
-    <h2>Qué no hace la app</h2>
+    <h2>4. Cuánto tiempo se conservan</h2>
     <ul>
-      <li>No envía el audio ni ningún otro dato a servidores de MTC Integral ni de terceros. Las únicas
-      conexiones son con Google (inicio de sesión y Google Drive).</li>
-      <li>No vende, comparte ni usa los datos para publicidad.</li>
-      <li>No usa los datos de Google para entrenar modelos de inteligencia artificial.</li>
+      <li>En el móvil: hasta que las borres. Las que ya están en tu Drive se borran del móvil automáticamente a los 7 días.</li>
+      <li>En tu Drive: hasta que tú las borres; la app nunca borra nada de tu Drive.</li>
+      <li>La credencial de Google: hasta que pulses «Desconectar» o retires el acceso desde tu cuenta de Google.</li>
     </ul>
 
-    <h2>Uso de los datos de Google</h2>
+    <h2>5. Tus derechos</h2>
+    <p>Puedes acceder a tus datos, rectificarlos, suprimirlos, limitar u oponerte a su tratamiento, pedir su portabilidad y retirar tu
+    consentimiento en cualquier momento, sin que afecte a lo tratado antes. En la práctica:</p>
+    <ul>
+      <li><b>Borrar</b> una grabación: botón de papelera en la app (y desde Drive, la copia de Drive).</li>
+      <li><b>Retirar el acceso a Drive</b>: «Desconectar» en la app o
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li><b>Llevarte tus grabaciones</b>: están en tu Drive como archivos MP3 normales.</li>
+      <li>Para cualquier otra petición, usa el contacto del apartado 1.</li>
+    </ul>
+    <p>Si crees que no hemos tratado bien tus datos, puedes reclamar ante la autoridad de protección de datos, en España la
+    <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
+
+    <h2>6. Grabar a otras personas</h2>
+    <p>Eres responsable de cómo usas la grabadora. Informa a las personas presentes de que estás grabando y pide su consentimiento
+    cuando la ley aplicable lo exija.</p>
+
+    <h2>7. Uso de los datos de Google</h2>
     <p>El uso que hace Grabadora G2 de la información recibida de las APIs de Google cumple la
     <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>,
     incluidos los requisitos de uso limitado.</p>
 
-    <h2>Conservación y borrado</h2>
-    <p>Las grabaciones que ya están en Google Drive se borran del móvil automáticamente a los 7 días; el usuario
-    también puede borrarlas antes desde la app. Las copias de Google Drive son del usuario y las gestiona él.
-    Para revocar el acceso de la app a Google Drive, pulse «Desconectar» en la app o elimine el acceso en
-    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+    <h2>8. Seguridad</h2>
+    <p>Las comunicaciones con Google van cifradas (HTTPS). La credencial de Google solo se guarda en tu móvil. Si encuentras un
+    problema de seguridad, avísanos por el contacto del apartado 1.</p>
 
-    <h2>Grabar a otras personas</h2>
-    <p>El usuario es responsable de informar a los participantes y obtener su consentimiento cuando la ley
-    aplicable lo exija antes de grabar una conversación.</p>
+    <h2>9. Menores</h2>
+    <p>La app no está dirigida a menores de 14 años.</p>
 
-    <h2>Contacto</h2>
-    <p>Para cualquier pregunta sobre esta política: <a href="https://github.com/MTCintegral/grabadora-g2/issues">abre una consulta en GitHub</a>.</p>
+    <h2>10. Cambios</h2>
+    <p>Si cambiamos esta política (por ejemplo, al añadir transcripción automática), actualizaremos esta página y la fecha de arriba
+    y, si el cambio afecta a cómo se tratan tus datos, te pediremos de nuevo el consentimiento en la app.</p>
 
     <div class="en">
       <h2>Summary in English</h2>
-      <p>Grabadora G2 is a plugin for Even Realities G2 glasses that records meetings and stores the recordings
-      in the user's own Google Drive. It requests only the <code>drive.file</code> scope, so it can access only
-      the files it creates. Audio and the Google token stay on the user's phone and in the user's Google Drive;
-      nothing is sent to MTC Integral or any third party, nothing is sold or used for advertising or to train AI
-      models. The app's use of information received from Google APIs adheres to the Google API Services User
-      Data Policy, including the Limited Use requirements. Uploaded recordings are deleted from the phone after
-      7 days. Access can be revoked at any time from the app or at myaccount.google.com/permissions.
-      Contact: https://github.com/MTCintegral/grabadora-g2/issues</p>
+      <p>Grabadora G2 is a plugin for Even Realities G2 glasses that records meetings only when you start it. Recordings are stored on
+      your phone (inside the Even app) and, if you connect it, in your own Google Drive using only the <code>drive.file</code> scope,
+      so the app can only access files it creates. Legal basis: your consent (GDPR art. 6.1.a). MTC Integral runs no servers that
+      receive your recordings and never sells them, uses them for advertising or to train AI models. Uploaded recordings are deleted
+      from the phone after 7 days; Drive copies stay until you delete them. You can delete recordings, disconnect Drive or revoke access
+      at myaccount.google.com/permissions at any time, and you may complain to your data protection authority. The app's use of
+      information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use
+      requirements. You are responsible for informing people you record. Contact:
+      <a href="https://github.com/MTCintegral/grabadora-g2/issues">github.com/MTCintegral/grabadora-g2/issues</a>.</p>
     </div>
+    <p><a href="index.html">← Grabadora G2</a></p>
   </body>
 </html>
