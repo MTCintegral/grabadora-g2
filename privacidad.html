@@ -16,13 +16,14 @@
   </head>
   <body>
     <h1>Meet &amp; Call Recorder · Privacy policy</h1>
-    <p>Last updated: 30 November 2026 (transcription subscription). <a href="#es">Versión en español ↓</a></p>
+    <p>Last updated: 3 December 2026. <a href="#es">Versión en español ↓</a></p>
 
     <p>Meet &amp; Call Recorder is a plug-in for Even Realities G2 glasses, distributed through Even Hub, that records meetings and phone calls
     with the glasses’ microphones and stores the recordings on the user’s phone and, if the user chooses, in their own Google Drive.</p>
 
     <h2>1. Data controller</h2>
-    <p>MTC Integral is responsible for the app. For any privacy question or to exercise your rights, write to
+    <p>The controller is MTC BUSINESS SOLUTIONS, S.L.U. (tax ID B02910289), trading as MTC Integral, Carrer Centre d’Empreses, nau 7,
+    17178 Les Preses (Girona), Spain. For any privacy question or to exercise your rights, write to
     <a href="mailto:info@mtcintegral.com">info@mtcintegral.com</a>. We will reply within one month at the latest.</p>
     <p>Even Realities, which provides the Even app and the Even Hub platform, is an independent controller of the data it processes in
     its own app; see its privacy policy.</p>
@@ -47,8 +48,10 @@
       </tr>
       <tr>
         <td><b>Upload counter</b>, only if you connect Google Drive: an account code that Google Drive gives your account (not your email or
-        name), your plan (free or Pro) and, for each recording uploaded, its name (date and time) and the month. Never the audio.</td>
-        <td>Apply the monthly upload limit of the free plan and recognise Pro users.</td>
+        name), your plan (free or Pro) and, for each recording uploaded, its name (date and time) and the month. If you have the transcription
+        subscription: its status, the subscription identifier Paddle gives us and, for each recording transcribed, its duration and the month.
+        Never the audio.</td>
+        <td>Apply the monthly upload limit of the free plan, recognise Pro users and subscribers, and count the transcription hours of the month.</td>
         <td>Performance of the service you request (art. 6.1.b).</td>
       </tr>
       <tr>
@@ -72,15 +75,17 @@
       <code>drive.file</code> permission, so it can only see and change the files and folders it creates itself. Google LLC provides this
       service as part of your own Google account; it may involve transfers outside the European Economic Area, covered by the EU-U.S. Data
       Privacy Framework and Google’s standard contractual clauses.</li>
-      <li><b>On our server</b>, only the upload counter described above. To know whose counter it is, the app sends the server its Google
-      credential; the server uses it at that moment to ask Google for the account code and does not store it. Connecting Google Drive and renewing that
+      <li><b>On our server</b>, only the counter described above and, with the transcription subscription, what is explained below. To know
+      whose counter it is, the app sends the server its Google credential; the server uses it at that moment to ask Google for the account
+      code and does not store it. The only exception is transcription: the temporary credential (it expires in under an hour) waits with the
+      request until the recording is processed. Connecting Google Drive and renewing that
       credential also go through our server, which adds the app’s key and forwards the request to Google without storing anything. The server runs on
       Cloudflare, Inc. as our data processor; this may involve transfers outside the European Economic Area, covered by the EU-U.S. Data
       Privacy Framework and standard contractual clauses.</li>
-      <li><b>Paddle.com</b>, only if you buy Pro. Paddle is our reseller and Merchant of Record: it collects your name, email, country and
+      <li><b>Paddle.com</b>, only if you buy Pro or subscribe to transcription. Paddle is our reseller and Merchant of Record: it collects your name, email, country and
       payment details to charge you, issue the receipt and handle taxes and refunds, as an independent controller under its own
-      <a href="https://www.paddle.com/legal/privacy">privacy policy</a>. We only receive the transaction number, which we link to your account
-      code to activate Pro; we never see your card details.</li>
+      <a href="https://www.paddle.com/legal/privacy">privacy policy</a>. We only receive the transaction number and, for a subscription, its
+      identifier and status, which we link to your account code to activate what you bought; we never see your card details.</li>
       <li><b>Transcription providers</b>, only if you subscribe to transcription: our server reads the MP3 of each new recording from your
       Drive (with the same Google credential, at that moment) and sends it to <b>ElevenLabs</b> (Eleven Labs Inc.), which transcribes it;
       the transcript is sent to <b>Anthropic</b> (Anthropic, PBC, “Claude”), which writes the minutes. Both act as our data processors under
@@ -93,9 +98,11 @@
     <h2>4. How long data is kept</h2>
     <ul>
       <li>On the phone: until you delete them. Recordings already in your Drive are deleted from the phone automatically after 7 days.</li>
-      <li>In your Drive: until you delete them; the app never deletes anything from your Drive.</li>
+      <li>In your Drive: until you delete them. The app only touches your Drive files when you ask it to: “Delete” on a selection or on a
+      recording that is only in Drive sends its files to the Drive bin (recoverable for 30 days), “Archive” moves them to the app’s Archive
+      folder, and renaming a recording renames its files.</li>
       <li>The Google credential: until you tap “Disconnect” or remove access from your Google account.</li>
-      <li>The upload counter: while you use the app. You can ask us to delete it at any time (section 1); if you use the app again, a new
+      <li>The upload counter, the subscription status and the transcription time count: while you use the app. You can ask us to delete it at any time (section 1); if you use the app again, a new
       counter starts.</li>
       <li>Transcript and minutes on our server: until the app saves them to your Drive, and 7 days at most. In your Drive: until you delete
       them.</li>
@@ -105,7 +112,8 @@
     <p>You can access, rectify and erase your data, restrict or object to its processing, ask for portability and withdraw your consent at
     any time, without affecting processing carried out before. In practice:</p>
     <ul>
-      <li><b>Delete</b> a recording: trash button in the app (and the Drive copy from Drive).</li>
+      <li><b>Delete</b> a recording: the trash button removes it from the phone and keeps the Drive copy, which then shows as “Only in Drive”;
+      from there the trash button sends it to the Drive bin. “Delete” on a selection does both at once.</li>
       <li><b>Remove Drive access</b>: “Disconnect” in the app or <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
       <li><b>Take your recordings with you</b>: they are ordinary MP3 files in your Drive.</li>
       <li>For any other request, use the contact in section 1.</li>
@@ -125,7 +133,8 @@
     including the Limited Use requirements.</p>
 
     <h2>8. Security</h2>
-    <p>Communications with Google and with our server are encrypted (HTTPS). The Google credential is only stored on your phone. If you find a security
+    <p>Communications with Google and with our server are encrypted (HTTPS). The Google credential is stored on your phone; our server only
+    holds a temporary copy while a transcription request is waiting (section 3). If you find a security
     problem, let us know using the contact in section 1.</p>
 
     <h2>9. Children</h2>
@@ -136,14 +145,16 @@
     the change affects how your data is processed, we will ask for your consent again in the app.</p>
 
     <hr id="es" style="margin-top: 48px" />
-    <h1>Meet &amp; Call Recorder · Política de privacidad (español)</h1>    <p>Última actualización: 30 de noviembre de 2026 (suscripción de transcripción).</p>
+    <h1>Meet &amp; Call Recorder · Política de privacidad (español)</h1>
+    <p>Última actualización: 3 de diciembre de 2026.</p>
 
     <p>Meet &amp; Call Recorder es un complemento (plugin) para las gafas Even Realities G2, distribuido a través de Even Hub, que graba
     reuniones y llamadas de teléfono con los micrófonos de las gafas y guarda las grabaciones en el móvil del usuario y, si este lo elige, en su
     propio Google Drive.</p>
 
     <h2>1. Responsable del tratamiento</h2>
-    <p>MTC Integral es el responsable de la app. Para cualquier consulta sobre privacidad o para ejercer tus derechos, escribe a
+    <p>El responsable es MTC BUSINESS SOLUTIONS, S.L.U. (NIF B02910289), con el nombre comercial MTC Integral, Carrer Centre d’Empreses,
+    nau 7, 17178 Les Preses (Girona), España. Para cualquier consulta sobre privacidad o para ejercer tus derechos, escribe a
     <a href="mailto:info@mtcintegral.com">info@mtcintegral.com</a>. Responderemos en el plazo máximo de un mes.</p>
     <p>Even Realities, que proporciona la app de Even y la plataforma Even Hub, es un responsable independiente de los datos
     que trata en su propia app; consulta su política de privacidad.</p>
@@ -168,8 +179,10 @@
       </tr>
       <tr>
         <td><b>Contador de subidas</b>, solo si conectas Google Drive: un código de cuenta que Google Drive asigna a tu cuenta (no tu correo
-        ni tu nombre), tu plan (gratuito o Pro) y, de cada grabación subida, su nombre (fecha y hora) y el mes. Nunca el audio.</td>
-        <td>Aplicar el límite mensual de subidas del plan gratuito y reconocer a los usuarios Pro.</td>
+        ni tu nombre), tu plan (gratuito o Pro) y, de cada grabación subida, su nombre (fecha y hora) y el mes. Si tienes la suscripción de
+        transcripción: su estado, el identificador de la suscripción que nos da Paddle y, de cada grabación transcrita, su duración y el mes.
+        Nunca el audio.</td>
+        <td>Aplicar el límite mensual de subidas del plan gratuito, reconocer a los usuarios Pro y a los suscriptores, y contar las horas de transcripción del mes.</td>
         <td>Ejecución del servicio que pides (art. 6.1.b).</td>
       </tr>
       <tr>
@@ -177,6 +190,11 @@
         puede incluir datos personales mencionados en la conversación) y el acta que se genera a partir de ella.</td>
         <td>Transcribir la grabación, hacer el acta y guardar ambas en tu Google Drive.</td>
         <td>Ejecución del servicio que contratas (art. 6.1.b). Las voces de otros participantes: ver el apartado 6.</td>
+      </tr>
+      <tr>
+        <td><b>Idioma</b> que eliges en la app.</td>
+        <td>Mostrarte la app en tu idioma.</td>
+        <td>Ejecución del servicio (art. 6.1.b).</td>
       </tr>
     </table>
     <p>La app no pide nombre, correo, ubicación ni ningún otro dato, no usa cookies de seguimiento ni analítica, y no crea perfiles.</p>
@@ -188,15 +206,18 @@
       permiso <code>drive.file</code>, así que solo puede ver y modificar los archivos y carpetas que ella misma crea. Google LLC
       presta este servicio como parte de tu propia cuenta de Google; puede implicar transferencias fuera del Espacio Económico
       Europeo, amparadas por el Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo de Google.</li>
-      <li><b>En nuestro servidor</b>, solo el contador de subidas descrito arriba. Para saber de quién es el contador, la app envía al
-      servidor su credencial de Google; el servidor la usa en ese momento para pedir a Google el código de cuenta y no la guarda. Conectar Google Drive y renovar esa
+      <li><b>En nuestro servidor</b>, solo el contador descrito arriba y, con la suscripción de transcripción, lo que se explica más abajo.
+      Para saber de quién es el contador, la app envía al servidor su credencial de Google; el servidor la usa en ese momento para pedir a
+      Google el código de cuenta y no la guarda. La única excepción es la transcripción: la credencial temporal (caduca en menos de una
+      hora) espera junto al encargo hasta que se procesa la grabación. Conectar Google Drive y renovar esa
       credencial también pasan por nuestro servidor, que añade la clave de la app y reenvía la petición a Google sin guardar nada. El
       servidor funciona en Cloudflare, Inc., como encargado del tratamiento; puede implicar transferencias fuera del Espacio Económico
       Europeo, amparadas por el Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo.</li>
-      <li><b>Paddle.com</b>, solo si compras Pro. Paddle es nuestro revendedor y vendedor oficial (Merchant of Record): recoge tu nombre,
+      <li><b>Paddle.com</b>, solo si compras Pro o te suscribes a la transcripción. Paddle es nuestro revendedor y vendedor oficial (Merchant of Record): recoge tu nombre,
       correo, país y datos de pago para cobrarte, emitir el recibo y gestionar impuestos y reembolsos, como responsable independiente según su
-      propia <a href="https://www.paddle.com/legal/privacy">política de privacidad</a>. Nosotros solo recibimos el número de la transacción, que
-      ligamos a tu código de cuenta para activar Pro; nunca vemos los datos de tu tarjeta.</li>
+      propia <a href="https://www.paddle.com/legal/privacy">política de privacidad</a>. Nosotros solo recibimos el número de la transacción y, si es una
+      suscripción, su identificador y su estado, que ligamos a tu código de cuenta para activar lo que has comprado; nunca vemos los datos
+      de tu tarjeta.</li>
       <li><b>Proveedores de transcripción</b>, solo si te suscribes a la transcripción: nuestro servidor lee el MP3 de cada grabación
       nueva de tu Drive (con la misma credencial de Google, en ese momento) y lo envía a <b>ElevenLabs</b> (Eleven Labs Inc.), que lo
       transcribe; la transcripción se envía a <b>Anthropic</b> (Anthropic, PBC, «Claude»), que redacta el acta. Ambos actúan como
@@ -210,9 +231,11 @@
     <h2>4. Cuánto tiempo se conservan</h2>
     <ul>
       <li>En el móvil: hasta que las borres. Las que ya están en tu Drive se borran del móvil automáticamente a los 7 días.</li>
-      <li>En tu Drive: hasta que tú las borres; la app nunca borra nada de tu Drive.</li>
+      <li>En tu Drive: hasta que tú las borres. La app solo toca tus archivos de Drive cuando tú se lo pides: «Eliminar» en una selección o
+      en una grabación que solo está en Drive manda sus archivos a la papelera de Drive (se pueden recuperar durante 30 días), «Archivar»
+      los mueve a la carpeta Archivo de la app, y cambiar el nombre de una grabación cambia el de sus archivos.</li>
       <li>La credencial de Google: hasta que pulses «Desconectar» o retires el acceso desde tu cuenta de Google.</li>
-      <li>El contador de subidas: mientras uses la app. Puedes pedirnos que lo borremos cuando quieras (apartado 1); si vuelves a usar la
+      <li>El contador de subidas, el estado de la suscripción y la cuenta del tiempo transcrito: mientras uses la app. Puedes pedirnos que lo borremos cuando quieras (apartado 1); si vuelves a usar la
       app, empieza un contador nuevo.</li>
       <li>Transcripción y acta en nuestro servidor: hasta que la app las guarda en tu Drive, y como mucho 7 días. En tu Drive: hasta que
       las borres.</li>
@@ -222,7 +245,8 @@
     <p>Puedes acceder a tus datos, rectificarlos, suprimirlos, limitar u oponerte a su tratamiento, pedir su portabilidad y retirar tu
     consentimiento en cualquier momento, sin que afecte a lo tratado antes. En la práctica:</p>
     <ul>
-      <li><b>Borrar</b> una grabación: botón de papelera en la app (y desde Drive, la copia de Drive).</li>
+      <li><b>Borrar</b> una grabación: el botón de papelera la quita del móvil y conserva la copia de Drive, que pasa a verse como «Solo en
+      Drive»; desde ahí, la papelera la manda a la papelera de Drive. «Eliminar» en una selección hace las dos cosas a la vez.</li>
       <li><b>Retirar el acceso a Drive</b>: «Desconectar» en la app o
         <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
       <li><b>Llevarte tus grabaciones</b>: están en tu Drive como archivos MP3 normales.</li>
@@ -245,7 +269,8 @@
     incluidos los requisitos de uso limitado.</p>
 
     <h2>8. Seguridad</h2>
-    <p>Las comunicaciones con Google y con nuestro servidor van cifradas (HTTPS). La credencial de Google solo se guarda en tu móvil. Si encuentras un
+    <p>Las comunicaciones con Google y con nuestro servidor van cifradas (HTTPS). La credencial de Google se guarda en tu móvil; nuestro servidor solo
+    tiene una copia temporal mientras espera un encargo de transcripción (apartado 3). Si encuentras un
     problema de seguridad, avísanos por el contacto del apartado 1.</p>
 
     <h2>9. Menores</h2>
